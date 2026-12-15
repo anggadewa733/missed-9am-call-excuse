@@ -1,15 +1,15 @@
 """Missed the 9 AM Call - entry program.
 
-Draft idea: no alarm clock, no traffic. A locked bathroom door at
-8:55 is specific, believable, and just humiliating enough to forgive.
-Cap is 120 characters, so every word has to pay rent.
+Revision: the window climb was too much. "Hostage negotiation"
+plus "damp" sells the same locked door in fewer, funnier words,
+and ending on "joining now" makes it a real message someone sends.
 """
 import os
 from pathlib import Path
 
 TEXT = (
-    "Sorry I missed the 9 AM call - I was locked in my own "
-    "bathroom and had to climb out the window."
+    "Sorry - my 8:55 shower became a hostage negotiation with a "
+    "locked bathroom door. I'm out, damp, and joining now."
 )
 
 
